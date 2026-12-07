@@ -15,7 +15,7 @@
       "message_ids": [197],
       "total_size_mb": 335,
       "patches": []
-    }
+    },
     {
       "id": "over_the_hill",
       "title": "over the hill",
@@ -24,10 +24,10 @@
       "description": "",
       "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2929250/header.jpg?t=1796289197",
       "steam_app_id": "2929250",
-      "exe_path": "",
+      "exe_path": "over_the_hill.exe",
       "archive_type": "rar_multipart",
       "archive_password": null,
-      "message_ids": [101],
+      "message_ids": [101, 102],
       "total_size_mb": 2090,
       "patches": []
     }
