@@ -1,0 +1,20 @@
+{
+  "channel_id": -1004359706660,
+  "games": [
+    {
+      "id": "How_to_Fish",
+      "title": "How to Fish",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "",
+      "cover_url": "",
+      "steam_app_id": "4001890",
+      "exe_path": "How to Fish.exe",
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [196],
+      "total_size_mb": 335,
+      "patches": []
+    }
+  ]
+}
