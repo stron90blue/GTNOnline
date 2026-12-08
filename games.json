@@ -6,7 +6,7 @@
       "title": "How to Fish",
       "version": "1.0.0",
       "base_version": "1.0.0",
-      "description": "",
+      "description": "Симулятор рыбалки с физикой для 1–4 игроков. Вы плывёте себе на лодке и тут внезапно врезаетесь в небольшой островок. Чтобы найти путь домой, придется научиться рыбачить.",
       "cover_url": "null",
       "steam_app_id": "4001890",
       "exe_path": "How to Fish/How to Fish.exe",
