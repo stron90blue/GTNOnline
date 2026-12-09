@@ -1,0 +1,1018 @@
+{
+  "channel_id": -1004359706660,
+  "games": [
+    {
+      "id": "Sons_of_the_Forest",
+      "title": "Sons of the Forest",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Открытый мир, строительство и крафт. Постройте хижину или целую базу у моря, заготавливайте мясо на зиму — еда и ресурсы будут scarce, и вы не единственный, кто ищет пропитание.",
+      "cover_url": null,
+      "steam_app_id": 1326470,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "total_size_mb": 10796,
+      "patches": []
+    },
+    {
+      "id": "Drive_Beyond_Horizons",
+      "title": "Drive Beyond Horizons",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Собирайте детали, ремонтируйте и кастомизируйте транспорт, выживайте в непредсказуемом роуд-трипе — в одиночку или в кооперативе до 4 игроков.",
+      "cover_url": null,
+      "steam_app_id": 2625420,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "total_size_mb": 16627,
+      "patches": []
+    },
+    {
+      "id": "Stonewards",
+      "title": "Stonewards",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативный рогалик-дефенс от первого лица для 1–4 игроков: добывайте ресурсы, отбивайтесь от орд монстров и защищайте крепость.",
+      "cover_url": null,
+      "steam_app_id": 4502710,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        22
+      ],
+      "total_size_mb": 613,
+      "patches": []
+    },
+    {
+      "id": "Stardew_Valley",
+      "title": "Stardew Valley",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Вам досталась старая дедушкина ферма в долине Стардью. С горстью монет и старыми инструментами вы начинаете новую жизнь — сможете ли превратить пустырь в цветущий сад?",
+      "cover_url": null,
+      "steam_app_id": 413150,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        24
+      ],
+      "total_size_mb": 457,
+      "patches": []
+    },
+    {
+      "id": "RV_There_Yet",
+      "title": "RV there yet?",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Вы с друзьями возвращаетесь домой из отпуска, но вынуждены свернуть на другую дорогу. Проведите свой автодом через глушь и найдите выезд на трассу 65.",
+      "cover_url": null,
+      "steam_app_id": 3949040,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        26,
+        27
+      ],
+      "total_size_mb": 2697,
+      "patches": []
+    },
+    {
+      "id": "Shady_Job",
+      "title": "Shady Job",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативное приключение: мафия хочет избавиться от трупа, а вы — строители. Ваша задача — донести мешок с телом до вершины небоскрёба и залить его бетоном.",
+      "cover_url": null,
+      "steam_app_id": 4190710,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        29
+      ],
+      "total_size_mb": 1078,
+      "patches": []
+    },
+    {
+      "id": "Gamble_With_Your_Friends",
+      "title": "Gamble With Your Friends",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Онлайн-кооперативный «казино-кроулер» до 6 игроков: вы делите банковский счёт и огромный долг, покупаете подозрительные предметы и поднимаетесь по зловещей башне казино.",
+      "cover_url": null,
+      "steam_app_id": 3892270,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        31
+      ],
+      "total_size_mb": 537,
+      "patches": []
+    },
+    {
+      "id": "Far_Far_West",
+      "title": "Far Far West",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Шумный кооперативный шутер для 4 игроков: отправляйтесь на Дикий Запад, убивайте монстров, колдуйте, выполняйте контракты и получайте награды.",
+      "cover_url": null,
+      "steam_app_id": 3124540,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        34,
+        35,
+        36
+      ],
+      "total_size_mb": 4702,
+      "patches": []
+    },
+    {
+      "id": "Schedule_I",
+      "title": "Schedule I",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Из мелкого наркодилера в короля: производите и распространяйте наркотики в грязном городе Хайленд-Пойнт. Расширяйте империю с помощью недвижимости, бизнеса и сотрудников.",
+      "cover_url": null,
+      "steam_app_id": 3164500,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        38,
+        39
+      ],
+      "total_size_mb": 2026,
+      "patches": []
+    },
+    {
+      "id": "Anime_Shop_Simulator",
+      "title": "Anime Shop Simulator",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Весёлый симулятор от первого лица: станьте владельцем собственного аниме-магазина. Управляйте магазином в одиночку или в онлайн-кооперативе с друзьями.",
+      "cover_url": null,
+      "steam_app_id": 3393280,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        41
+      ],
+      "total_size_mb": 924,
+      "patches": []
+    },
+    {
+      "id": "ASTRONEER",
+      "title": "ASTRONEER",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Взаимодействуйте со странными новыми мирами: лепите окружающую среду, как глину. Стройте базу, управляйте ресурсами и автоматизируйте производство — в одиночку или с друзьями.",
+      "cover_url": null,
+      "steam_app_id": 361420,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        52,
+        53
+      ],
+      "total_size_mb": 2848,
+      "patches": []
+    },
+    {
+      "id": "Friendly_Steps",
+      "title": "Friendly Steps",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Хардкорный кооперативный симулятор ходьбы на физике: смешные полосы препятствий и ужасное управление. Внимание: эта игра вызывает приступы ярости.",
+      "cover_url": null,
+      "steam_app_id": 4279630,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        55
+      ],
+      "total_size_mb": 513,
+      "patches": []
+    },
+    {
+      "id": "Carry_The_Glass",
+      "title": "Carry The Glass",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативный платформер для двоих: вы — две эксцентричные строительницы. Пронесите хрупкое стеклянное окно через красочные уровни с препятствиями, общаясь и координируя действия.",
+      "cover_url": null,
+      "steam_app_id": 3263320,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        57
+      ],
+      "total_size_mb": 1016,
+      "patches": []
+    },
+    {
+      "id": "Green_Hell",
+      "title": "Green Hell",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Открытый мир выживания в уникальной и таинственной Амазонке. Используйте реальные техники выживания: стройте укрытия, создавайте инструменты и оружие, охотитесь и лечите раны.",
+      "cover_url": null,
+      "steam_app_id": 815370,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        59,
+        60,
+        61
+      ],
+      "total_size_mb": 5608,
+      "patches": []
+    },
+    {
+      "id": "Wrap_House_Simulator",
+      "title": "Wrap House Simulator",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Управляйте собственной шаурмичной: режьте, жарьте и подавайте в этом кулинарном приключении. Настраивайте магазин, осваивайте гриль и выживайте в час пик — в одиночку или в кооперативе до 4 игроков.",
+      "cover_url": null,
+      "steam_app_id": 3533100,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        65,
+        66
+      ],
+      "total_size_mb": 3173,
+      "patches": []
+    },
+    {
+      "id": "Shift_At_Midnight",
+      "title": "Shift At Midnight",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативный хоррор про ночную смену на заправке в 1993 году: среди посетителей скрываются доппельгангеры. Проверяйте документы, осматривайте внешность и выживайте.",
+      "cover_url": null,
+      "steam_app_id": 3722330,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        75
+      ],
+      "total_size_mb": 326,
+      "patches": []
+    },
+    {
+      "id": "SOS_OPS",
+      "title": "SOS OPS!",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Хаотичная кооперативная игра о спасении города, где вы с друзьями превращаете каждую миссию в абсолютное безумие. Собирайте команду до 4 игроков.",
+      "cover_url": null,
+      "steam_app_id": 2475460,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        77
+      ],
+      "total_size_mb": 896,
+      "patches": []
+    },
+    {
+      "id": "Invokyr",
+      "title": "Invokyr",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативное хоррор-приключение: соберите друзей и войдите в проклятую сверхъестественную настольную игру, где каждый бросок кубика приносит новые опасности.",
+      "cover_url": null,
+      "steam_app_id": 3883570,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        79,
+        80
+      ],
+      "total_size_mb": 3861,
+      "patches": []
+    },
+    {
+      "id": "Satisfactory",
+      "title": "Satisfactory",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Стройте трубопроводы, автоматизируйте производство и исследуйте чужую планету. Открытый мир площадью 30 кв. км с уникальной фауной — в одиночку или с друзьями.",
+      "cover_url": null,
+      "steam_app_id": 526870,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "total_size_mb": 11734,
+      "patches": []
+    },
+    {
+      "id": "Permafrost",
+      "title": "Permafrost",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Постапокалиптический симулятор выживания в ледяном мире: играйте за инженера «Рука» в замёрзшей пустоши, сражайтесь с враждебным Культом Луны и выживайте.",
+      "cover_url": null,
+      "steam_app_id": 2254990,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "total_size_mb": 16961,
+      "patches": []
+    },
+    {
+      "id": "over_the_hill",
+      "title": "over the hill",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Откройте для себя мир в золотой век бездорожья. За рулем культовых внедорожников 60–80-х годов — в одиночку или с друзьями — покоряйте сложные трассы и исследуйте живописные места.",
+      "cover_url": null,
+      "steam_app_id": 2929250,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        101,
+        102
+      ],
+      "total_size_mb": 2091,
+      "patches": []
+    },
+    {
+      "id": "Phasmophobia",
+      "title": "Phasmophobia",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативный хоррор для 4 игроков: расследуйте паранормальные явления, используйте оборудование для охоты за призраками и определяйте тип сущности, чтобы изгнать её.",
+      "cover_url": null,
+      "steam_app_id": 739630,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "total_size_mb": 16466,
+      "patches": []
+    },
+    {
+      "id": "Grand_Casino_Simulator",
+      "title": "Grand Casino Simulator",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Ремонтируйте и обслуживайте собственное казино: чините дымящиеся игровые автоматы, разбирайтесь с вандалами и граффитистами, устраивайте пожары и удерживайте игроков.",
+      "cover_url": null,
+      "steam_app_id": 3412160,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        115,
+        116,
+        117
+      ],
+      "total_size_mb": 5622,
+      "patches": []
+    },
+    {
+      "id": "Chained_Beasts",
+      "title": "Chained Beasts",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Гладиаторский рогалик для 1–4 игроков: сражайтесь в хаотичных битвах, прикованные цепями к друзьям. Используйте цепи и арену, чтобы побеждать врагов и завоёвывать толпу.",
+      "cover_url": null,
+      "steam_app_id": 3569420,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        119
+      ],
+      "total_size_mb": 765,
+      "patches": []
+    },
+    {
+      "id": "Trash_Day",
+      "title": "Trash Day",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативное приключение с физикой: играйте за енотов, воруйте тележки, собирайте мусор и вместе добирайтесь до «Енотового рая».",
+      "cover_url": null,
+      "steam_app_id": 3314580,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        121
+      ],
+      "total_size_mb": 1287,
+      "patches": []
+    },
+    {
+      "id": "Double_Dealers",
+      "title": "Double Dealers",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Аукционная игра на 3–6 игроков, построенная на блефе и манипуляциях: скрывайте правду, превращайте рискованные сделки в прибыль и переигрывайте соперников.",
+      "cover_url": null,
+      "steam_app_id": 4218620,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        123
+      ],
+      "total_size_mb": 427,
+      "patches": []
+    },
+    {
+      "id": "Deep_Dish_Dungeon",
+      "title": "Deep Dish Dungeon",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Подземное приключение с элементами метроидвании и крафта: исследуйте коридоры, собирайте ресурсы, готовьте сытные блюда и раскрывайте тайны — в одиночку или с друзьями.",
+      "cover_url": null,
+      "steam_app_id": 2871520,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        125
+      ],
+      "total_size_mb": 360,
+      "patches": []
+    },
+    {
+      "id": "Frog_Sqwad",
+      "title": "Frog Sqwad",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Мультиплеер через Radmin VPN. Мод на локальный мультиплеер писал автор канала, по багам писать ему. Хаотичный кооператив про лягушек: раскачивайтесь на языках, прыгайте, запускайте друзей и ешьте, чтобы стать гигантской лягушкой.",
+      "cover_url": null,
+      "steam_app_id": 3989960,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        127
+      ],
+      "total_size_mb": 738,
+      "patches": []
+    },
+    {
+      "id": "Pratfall",
+      "title": "Pratfall",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативная игра, где вы падаете, копаете и взрываете свой путь через опасную пещерную систему, чтобы спасти пропавшую собаку. Ловите друзей и следите за ногами.",
+      "cover_url": null,
+      "steam_app_id": 4244510,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        129
+      ],
+      "total_size_mb": 268,
+      "patches": []
+    },
+    {
+      "id": "Barfender",
+      "title": "Barfender",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Хаотичный кооперативный симулятор бара: разливайте напитки, убирайте катастрофы, останавливайте драки и пытайтесь удержать бар на плаву, пока всё разваливается.",
+      "cover_url": null,
+      "steam_app_id": 4159680,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        131
+      ],
+      "total_size_mb": 876,
+      "patches": []
+    },
+    {
+      "id": "GONE_Fishing",
+      "title": "GONE Fishing",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативная рыбалка с хоррор-элементами: ловите более 100 видов существ, продавайте улов, покупайте снаряжение и утоляйте голод древнего монстра, скрывающегося в глубинах озера.",
+      "cover_url": null,
+      "steam_app_id": 3645890,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        133,
+        134,
+        135
+      ],
+      "total_size_mb": 4956,
+      "patches": []
+    },
+    {
+      "id": "Lucid_Cats",
+      "title": "Lucid Cats",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Онлайн-кооперативный хоррор-экстракшн до 4 игроков: засыпайте, собирайте добычу в общем кошмаре и находите выход, чтобы сохранить ценности.",
+      "cover_url": null,
+      "steam_app_id": 4778540,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        137
+      ],
+      "total_size_mb": 411,
+      "patches": []
+    },
+    {
+      "id": "Risk_of_Rain_2",
+      "title": "Risk of Rain 2",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Выберитесь с хаотичной неизвестной планеты, отбиваясь от полчищ безумных монстров в одиночку или с друзьями. Неожиданно комбинируйте найденные предметы и становитесь разрушительной силой.",
+      "cover_url": null,
+      "steam_app_id": 632360,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        139,
+        140
+      ],
+      "total_size_mb": 3076,
+      "patches": []
+    },
+    {
+      "id": "Hubble_Bubble",
+      "title": "Hubble Bubble",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Онлайн-кооперативный хаос для 1–4 игроков в кальянной на космической станции: готовьте кофе, смузи и бургеры, пока гравитация отключается, а клиенты теряют терпение.",
+      "cover_url": null,
+      "steam_app_id": 5013160,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        142
+      ],
+      "total_size_mb": 116,
+      "patches": []
+    },
+    {
+      "id": "Crack",
+      "title": "Crack",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативная инкрементальная приключенческая игра: объединитесь с друзьями, чтобы расколоть гигантское загадочное яйцо в лаборатории любыми средствами.",
+      "cover_url": null,
+      "steam_app_id": 4312190,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        144
+      ],
+      "total_size_mb": 751,
+      "patches": []
+    },
+    {
+      "id": "ELDEN_RING_NIGHTREIGN",
+      "title": "ELDEN RING NIGHTREIGN",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативный рогалик-экшен в сеттинге Elden Ring: управляйте уникальными героями, каждый из которых обладает пассивной способностью, навыком и высшим искусством.",
+      "cover_url": null,
+      "steam_app_id": 2622380,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159
+      ],
+      "total_size_mb": 26152,
+      "patches": []
+    },
+    {
+      "id": "Nomad_Drive",
+      "title": "Nomad Drive",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Постапокалиптическое дорожное приключение: ремонтируйте и улучшайте старый дом на колёсах, собирайте ресурсы, готовьте, рыбачьте и выживайте в процедурно генерируемом мире — в одиночку или с друзьями.",
+      "cover_url": null,
+      "steam_app_id": 2223980,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        161,
+        162
+      ],
+      "total_size_mb": 2248,
+      "patches": []
+    },
+    {
+      "id": "Moonshiner_Simulator",
+      "title": "Симулятор Самогонщика / Moonshiner Simulator",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Экономический симулятор производства крепкого алкоголя: пройдите путь от самодельного дистиллятора до профессионального оборудования и постройте подпольную империю.",
+      "cover_url": null,
+      "steam_app_id": 4179280,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        164,
+        165,
+        166,
+        167
+      ],
+      "total_size_mb": 7315,
+      "patches": []
+    },
+    {
+      "id": "MycoRelic",
+      "title": "MycoRelic",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативная экшен-RPG от третьего лица на островах, населённых племенами грибных роботов. Вы — разумный гриб, ожививший заброшенное роботизированное тело.",
+      "cover_url": null,
+      "steam_app_id": 2624080,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        169
+      ],
+      "total_size_mb": 777,
+      "patches": []
+    },
+    {
+      "id": "Lightyear_Frontier",
+      "title": "Lightyear Frontier",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Собирайте ресурсы, стройте, занимайтесь ремеслами и улучшайте своего робота, чтобы создать ферму мечты. В компанию можно взять до трёх друзей.",
+      "cover_url": null,
+      "steam_app_id": 1677110,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        171,
+        172,
+        173
+      ],
+      "total_size_mb": 4076,
+      "patches": []
+    },
+    {
+      "id": "Raft",
+      "title": "Raft",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Собирайте обломки, чтобы выжить, расширяйте свой плот и плывите к забытым опасным островам. Стройте снаряжение, оружие и грядки, защищайте плот и готовьте еду.",
+      "cover_url": null,
+      "steam_app_id": 648800,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        175,
+        176
+      ],
+      "total_size_mb": 2391,
+      "patches": []
+    },
+    {
+      "id": "Voodoo_Fishin",
+      "title": "Voodoo Fishin'",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Жутко-уютная кооперативная рыбалка для 1–6 игроков с голосовым чатом по близости: исследуйте проклятое болото, продавайте улов по весу и выживайте, пока в темноте на вас идёт охота.",
+      "cover_url": null,
+      "steam_app_id": 3071240,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        178,
+        179
+      ],
+      "total_size_mb": 2748,
+      "patches": []
+    },
+    {
+      "id": "Finals_Week_Posledniy_Ekzamen",
+      "title": "Finals Week: Последний экзамен",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативный симулятор списывания для 1–4 игроков: крадите ответы, уклоняйтесь от учителя и используйте все инструменты, чтобы сдать выпускные экзамены, не прочитав ни страницы.",
+      "cover_url": null,
+      "steam_app_id": 4715160,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        181
+      ],
+      "total_size_mb": 1149,
+      "patches": []
+    },
+    {
+      "id": "Safari_TV",
+      "title": "Safari-TV",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Кооперативная игра про сафари для 2–4 игроков: водите полностью разрушаемый грузовик, заботьтесь о туристах, снимайте хаос на видео и развивайте свой канал.",
+      "cover_url": null,
+      "steam_app_id": 5118500,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        183,
+        184
+      ],
+      "total_size_mb": 3596,
+      "patches": []
+    },
+    {
+      "id": "YAPYAP",
+      "title": "YAPYAP",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Магический кооператив: вы с друзьями — низшие миньоны, посланные сеять хаос в башне враждебного архимага. Используйте собственный голос для произнесения заклинаний.",
+      "cover_url": null,
+      "steam_app_id": 3834090,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        186
+      ],
+      "total_size_mb": 1026,
+      "patches": []
+    },
+    {
+      "id": "Burglin_Gnomes",
+      "title": "Burglin' Gnomes",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Онлайн-кооператив про крошечных гномов: врывайтесь в дома, устраивайте хаос, избегайте опасностей и выполняйте задания Верховного гнома, мастеря снаряжение и улучшая дом.",
+      "cover_url": null,
+      "steam_app_id": 3844970,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        188,
+        189
+      ],
+      "total_size_mb": 3164,
+      "patches": []
+    },
+    {
+      "id": "REPO",
+      "title": "R.E.P.O.",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Онлайн-кооперативный хоррор с физикой и голосовым чатом по близости: с друзьями (до 6 человек) проникайте в жуткие места и извлекайте ценные предметы с помощью физического захвата.",
+      "cover_url": null,
+      "steam_app_id": 3241660,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        191
+      ],
+      "total_size_mb": 894,
+      "patches": []
+    },
+    {
+      "id": "BOMBANANA",
+      "title": "BOMBANANA!",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Хаотичный кооперативный симулятор разминирования для трёх игроков: одна обезьяна видит, другая слышит, третья может говорить — вместе обезвредьте бомбу.",
+      "cover_url": null,
+      "steam_app_id": 4656000,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        193
+      ],
+      "total_size_mb": 320,
+      "patches": []
+    },
+    {
+      "id": "Guilty_as_Sock",
+      "title": "Guilty as Sock!",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Весёлая онлайн-пати-игра про судебный хаос: используйте абсурдные доказательства, стройте дикие аргументы и выносите вердикты. Импровизируйте, стройте стратегии и кричите «Протестую!».",
+      "cover_url": null,
+      "steam_app_id": 3400930,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        195
+      ],
+      "total_size_mb": 861,
+      "patches": []
+    },
+    {
+      "id": "How_to_Fish",
+      "title": "How to Fish",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Симулятор рыбалки с физикой для 1–4 игроков. Вы плывёте себе на лодке и тут внезапно врезаетесь в небольшой островок. Чтобы найти путь домой, придется научиться рыбачить.",
+      "cover_url": null,
+      "steam_app_id": 4001890,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        197
+      ],
+      "total_size_mb": 335,
+      "patches": []
+    },
+    {
+      "id": "7_Days_to_Die",
+      "title": "7 Days to Die",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Симулятор выживания с элементами хоррора: создавайте и чините оружие, броню, инструменты и транспорт по 500+ рецептам, ищите схемы и отбивайтесь от орд мертвецов.",
+      "cover_url": null,
+      "steam_app_id": 251570,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207
+      ],
+      "total_size_mb": 16325,
+      "patches": []
+    },
+    {
+      "id": "Palworld",
+      "title": "Palworld",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Собирайте удивительных существ — Палов — на просторах огромного мира, отправляйте их сражаться и трудиться на фабриках, стройте с их помощью здания и выращивайте плантации в этом абсолютно новом симуляторе выживания в открытом мире, поддерживающем совместный режим.",
+      "cover_url": null,
+      "steam_app_id": 1623730,
+      "exe_path": null,
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224
+      ],
+      "total_size_mb": 29964,
+      "patches": []
+    },
+    {
+      "id": "Necesse",
+      "title": "Necesse",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Стройте, выполняйте задания и покоряйте бескрайний процедурно генерируемый мир в одиночку или с друзьями. Развивайте поселение, исследуйте подземелья, сражайтесь с монстрами, добывайте руду, создавайте снаряжение, нанимайте мастеров – и это далеко не все!",
+      "cover_url": null,
+      "steam_app_id": 1169040,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        226
+      ],
+      "total_size_mb": 368,
+      "patches": []
+    },
+    {
+      "id": "Tinkerlands",
+      "title": "Tinkerlands",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Исследуйте, крафтите и сражайтесь на неизведанных островах в одиночку или в кооперативе до 4 игроков! Tinkerlands — это захватывающее приключение, где вы будете строить поселение, мастерить полезные инструменты для выживания и даже использовать магию!",
+      "cover_url": null,
+      "steam_app_id": 2617700,
+      "exe_path": null,
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [
+        228
+      ],
+      "total_size_mb": 158,
+      "patches": []
+    }
+  ]
+}
