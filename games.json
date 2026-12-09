@@ -2,81 +2,6 @@
   "channel_id": -1004359706660,
   "games": [
     {
-      "id": "How_to_Fish",
-      "title": "How to Fish",
-      "version": "1.0.0",
-      "base_version": "1.0.0",
-      "description": "Симулятор рыбалки с физикой для 1–4 игроков. Вы плывёте себе на лодке и тут внезапно врезаетесь в небольшой островок. Чтобы найти путь домой, придется научиться рыбачить.",
-      "cover_url": "null",
-      "steam_app_id": "4001890",
-      "exe_path": "null",
-      "archive_type": "rar_single",
-      "archive_password": null,
-      "message_ids": [197],
-      "total_size_mb": 335,
-      "patches": []
-    },
-    {
-      "id": "over_the_hill",
-      "title": "over the hill",
-      "version": "1.0.0",
-      "base_version": "1.0.0",
-      "description": "Откройте для себя мир в золотой век бездорожья. За рулем культовых внедорожников 60–80-х годов — в одиночку или с друзьями — покоряйте сложные трассы и исследуйте живописные места.",
-      "cover_url": "null",
-      "steam_app_id": "2929250",
-      "exe_path": "null",
-      "archive_type": "rar_multipart",
-      "archive_password": null,
-      "message_ids": [101, 102],
-      "total_size_mb": 2090,
-      "patches": []
-    },
-    {
-      "id": "Tinkerlands",
-      "title": "Tinkerlands",
-      "version": "1.0.0",
-      "base_version": "1.0.0",
-      "description": "Исследуйте, крафтите и сражайтесь на неизведанных островах в одиночку или в кооперативе до 4 игроков! Tinkerlands — это захватывающее приключение, где вы будете строить поселение, мастерить полезные инструменты для выживания и даже использовать магию!",
-      "cover_url": "null",
-      "steam_app_id": "2617700",
-      "exe_path": "null",
-      "archive_type": "rar_single",
-      "archive_password": null,
-      "message_ids": [228],
-      "total_size_mb": 158,
-      "patches": []
-    },
-    {
-      "id": "Necesse",
-      "title": "Necesse",
-      "version": "1.0.0",
-      "base_version": "1.0.0",
-      "description": "Стройте, выполняйте задания и покоряйте бескрайний процедурно генерируемый мир в одиночку или с друзьями. Развивайте поселение, исследуйте подземелья, сражайтесь с монстрами, добывайте руду, создавайте снаряжение, нанимайте мастеров – и это далеко не все!",
-      "cover_url": "null",
-      "steam_app_id": "1169040",
-      "exe_path": "null",
-      "archive_type": "rar_single",
-      "archive_password": null,
-      "message_ids": [226],
-      "total_size_mb": 367,
-      "patches": []
-    },
-    {
-      "id": "Palworld",
-      "title": "Palworld",
-      "version": "1.0.0",
-      "base_version": "1.0.0",
-      "description": "Собирайте удивительных существ — Палов — на просторах огромного мира, отправляйте их сражаться и трудиться на фабриках, стройте с их помощью здания и выращивайте плантации в этом абсолютно новом симуляторе выживания в открытом мире, поддерживающем совместный режим.",
-      "cover_url": "null",
-      "steam_app_id": "1623730",
-      "exe_path": "null",
-      "archive_type": "rar_multipart",
-      "archive_password": null,
-      "message_ids": [209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224],
-      "total_size_mb": 29964,
-      "patches": []
-    },
-    {
       "id": "Sons_of_the_Forest",
       "title": "Sons of the Forest",
       "version": "1.0.0",
@@ -85,10 +10,10 @@
       "cover_url": "null",
       "steam_app_id": "1326470",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [3, 4, 5, 6, 7, 8],
-      "total_size_mb": null,
+      "total_size_mb": 10795.8,
       "patches": []
     },
     {
@@ -100,10 +25,10 @@
       "cover_url": "null",
       "steam_app_id": "2625420",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
-      "message_ids": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
-      "total_size_mb": null,
+      "message_ids": [10, 11, 12, 13, 14, 15, 16, 17, 18],
+      "total_size_mb": 16627.0,
       "patches": []
     },
     {
@@ -115,10 +40,10 @@
       "cover_url": "null",
       "steam_app_id": "4502710",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [22],
-      "total_size_mb": null,
+      "total_size_mb": 612.6,
       "patches": []
     },
     {
@@ -130,10 +55,10 @@
       "cover_url": "null",
       "steam_app_id": "413150",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [24],
-      "total_size_mb": null,
+      "total_size_mb": 457.2,
       "patches": []
     },
     {
@@ -145,10 +70,10 @@
       "cover_url": "null",
       "steam_app_id": "3949040",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [26, 27],
-      "total_size_mb": null,
+      "total_size_mb": 2697.3,
       "patches": []
     },
     {
@@ -160,10 +85,10 @@
       "cover_url": "null",
       "steam_app_id": "4190710",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [29],
-      "total_size_mb": null,
+      "total_size_mb": 1078.0,
       "patches": []
     },
     {
@@ -175,10 +100,10 @@
       "cover_url": "null",
       "steam_app_id": "3892270",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
-      "message_ids": [31, 32],
-      "total_size_mb": null,
+      "message_ids": [31],
+      "total_size_mb": 536.6,
       "patches": []
     },
     {
@@ -190,10 +115,10 @@
       "cover_url": "null",
       "steam_app_id": "3124540",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [34, 35, 36],
-      "total_size_mb": null,
+      "total_size_mb": 4702.4,
       "patches": []
     },
     {
@@ -205,10 +130,10 @@
       "cover_url": "null",
       "steam_app_id": "3164500",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [38, 39],
-      "total_size_mb": null,
+      "total_size_mb": 2025.9,
       "patches": []
     },
     {
@@ -220,10 +145,10 @@
       "cover_url": "null",
       "steam_app_id": "3393280",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [41],
-      "total_size_mb": null,
+      "total_size_mb": 924.4,
       "patches": []
     },
     {
@@ -235,9 +160,9 @@
       "cover_url": "null",
       "steam_app_id": "3527290",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "torrent",
       "archive_password": null,
-      "message_ids": [],
+      "message_ids": [43],
       "total_size_mb": null,
       "patches": []
     },
@@ -250,7 +175,7 @@
       "cover_url": "null",
       "steam_app_id": "1478500",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "torrent",
       "archive_password": null,
       "message_ids": [45],
       "total_size_mb": null,
@@ -265,9 +190,9 @@
       "cover_url": "null",
       "steam_app_id": "2119830",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "torrent",
       "archive_password": null,
-      "message_ids": [47, 48, 49, 50],
+      "message_ids": [47],
       "total_size_mb": null,
       "patches": []
     },
@@ -280,10 +205,10 @@
       "cover_url": "null",
       "steam_app_id": "361420",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [52, 53],
-      "total_size_mb": null,
+      "total_size_mb": 2847.5,
       "patches": []
     },
     {
@@ -295,10 +220,10 @@
       "cover_url": "null",
       "steam_app_id": "4279630",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [55],
-      "total_size_mb": null,
+      "total_size_mb": 512.9,
       "patches": []
     },
     {
@@ -310,10 +235,10 @@
       "cover_url": "null",
       "steam_app_id": "3263320",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [57],
-      "total_size_mb": null,
+      "total_size_mb": 1015.8,
       "patches": []
     },
     {
@@ -325,10 +250,10 @@
       "cover_url": "null",
       "steam_app_id": "815370",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [59, 60, 61],
-      "total_size_mb": null,
+      "total_size_mb": 5607.6,
       "patches": []
     },
     {
@@ -340,7 +265,7 @@
       "cover_url": "null",
       "steam_app_id": "1211020",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "torrent",
       "archive_password": null,
       "message_ids": [63],
       "total_size_mb": null,
@@ -355,11 +280,17 @@
       "cover_url": "null",
       "steam_app_id": "3533100",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
-      "message_ids": [65, 66, 67, 70, 71, 72, 73],
-      "total_size_mb": null,
-      "patches": []
+      "message_ids": [65, 66],
+      "total_size_mb": 3173.0,
+      "patches": [
+        {
+          "message_id": 67,
+          "file_name": "Rep.rar",
+          "note": "Распаковать в корневую папку игры с заменой файлов"
+        }
+      ]
     },
     {
       "id": "Shift_At_Midnight",
@@ -370,10 +301,10 @@
       "cover_url": "null",
       "steam_app_id": "3722330",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [75],
-      "total_size_mb": null,
+      "total_size_mb": 326.2,
       "patches": []
     },
     {
@@ -385,10 +316,10 @@
       "cover_url": "null",
       "steam_app_id": "2475460",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [77],
-      "total_size_mb": null,
+      "total_size_mb": 895.9,
       "patches": []
     },
     {
@@ -400,10 +331,10 @@
       "cover_url": "null",
       "steam_app_id": "3883570",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [79, 80],
-      "total_size_mb": null,
+      "total_size_mb": 3860.7,
       "patches": []
     },
     {
@@ -415,10 +346,10 @@
       "cover_url": "null",
       "steam_app_id": "526870",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [82, 83, 84, 85, 86, 87],
-      "total_size_mb": null,
+      "total_size_mb": 11733.6,
       "patches": []
     },
     {
@@ -430,10 +361,25 @@
       "cover_url": "null",
       "steam_app_id": "2254990",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
-      "message_ids": [89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99],
-      "total_size_mb": null,
+      "message_ids": [89, 90, 91, 92, 93, 94, 95, 96, 97],
+      "total_size_mb": 16960.7,
+      "patches": []
+    },
+    {
+      "id": "over_the_hill",
+      "title": "over the hill",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Откройте для себя мир в золотой век бездорожья. За рулем культовых внедорожников 60–80-х годов — в одиночку или с друзьями — покоряйте сложные трассы и исследуйте живописные места.",
+      "cover_url": "null",
+      "steam_app_id": "2929250",
+      "exe_path": "null",
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [101, 102],
+      "total_size_mb": 2090.7,
       "patches": []
     },
     {
@@ -445,11 +391,17 @@
       "cover_url": "null",
       "steam_app_id": "739630",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [104, 105, 106, 107, 108, 109, 110, 111, 112],
-      "total_size_mb": null,
-      "patches": []
+      "total_size_mb": 16466.0,
+      "patches": [
+        {
+          "message_id": 113,
+          "file_name": "Phasmopatch.zip",
+          "note": "Скинуть в корневую папку игры с заменой файлов"
+        }
+      ]
     },
     {
       "id": "Grand_Casino_Simulator",
@@ -460,10 +412,10 @@
       "cover_url": "null",
       "steam_app_id": "3412160",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [115, 116, 117],
-      "total_size_mb": null,
+      "total_size_mb": 5621.5,
       "patches": []
     },
     {
@@ -475,10 +427,10 @@
       "cover_url": "null",
       "steam_app_id": "3569420",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [119],
-      "total_size_mb": null,
+      "total_size_mb": 765.1,
       "patches": []
     },
     {
@@ -490,10 +442,10 @@
       "cover_url": "null",
       "steam_app_id": "3314580",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [121],
-      "total_size_mb": null,
+      "total_size_mb": 1287.3,
       "patches": []
     },
     {
@@ -505,10 +457,10 @@
       "cover_url": "null",
       "steam_app_id": "4218620",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [123],
-      "total_size_mb": null,
+      "total_size_mb": 426.6,
       "patches": []
     },
     {
@@ -520,10 +472,10 @@
       "cover_url": "null",
       "steam_app_id": "2871520",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [125],
-      "total_size_mb": null,
+      "total_size_mb": 359.6,
       "patches": []
     },
     {
@@ -535,10 +487,10 @@
       "cover_url": "null",
       "steam_app_id": "3989960",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [127],
-      "total_size_mb": null,
+      "total_size_mb": 737.5,
       "patches": []
     },
     {
@@ -550,10 +502,10 @@
       "cover_url": "null",
       "steam_app_id": "4244510",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [129],
-      "total_size_mb": null,
+      "total_size_mb": 268.1,
       "patches": []
     },
     {
@@ -565,10 +517,10 @@
       "cover_url": "null",
       "steam_app_id": "4159680",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [131],
-      "total_size_mb": null,
+      "total_size_mb": 875.7,
       "patches": []
     },
     {
@@ -580,10 +532,10 @@
       "cover_url": "null",
       "steam_app_id": "3645890",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [133, 134, 135],
-      "total_size_mb": null,
+      "total_size_mb": 4956.0,
       "patches": []
     },
     {
@@ -595,10 +547,10 @@
       "cover_url": "null",
       "steam_app_id": "4778540",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [137],
-      "total_size_mb": null,
+      "total_size_mb": 411.4,
       "patches": []
     },
     {
@@ -610,10 +562,10 @@
       "cover_url": "null",
       "steam_app_id": "632360",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [139, 140],
-      "total_size_mb": null,
+      "total_size_mb": 3076.1,
       "patches": []
     },
     {
@@ -625,10 +577,10 @@
       "cover_url": "null",
       "steam_app_id": "5013160",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [142],
-      "total_size_mb": null,
+      "total_size_mb": 115.7,
       "patches": []
     },
     {
@@ -640,10 +592,10 @@
       "cover_url": "null",
       "steam_app_id": "4312190",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [144],
-      "total_size_mb": null,
+      "total_size_mb": 750.8,
       "patches": []
     },
     {
@@ -655,10 +607,10 @@
       "cover_url": "null",
       "steam_app_id": "2622380",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159],
-      "total_size_mb": null,
+      "total_size_mb": 26152.3,
       "patches": []
     },
     {
@@ -670,10 +622,10 @@
       "cover_url": "null",
       "steam_app_id": "2223980",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [161, 162],
-      "total_size_mb": null,
+      "total_size_mb": 2248.0,
       "patches": []
     },
     {
@@ -685,10 +637,10 @@
       "cover_url": "null",
       "steam_app_id": "4179280",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [164, 165, 166, 167],
-      "total_size_mb": null,
+      "total_size_mb": 7315.3,
       "patches": []
     },
     {
@@ -700,10 +652,10 @@
       "cover_url": "null",
       "steam_app_id": "2624080",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [169],
-      "total_size_mb": null,
+      "total_size_mb": 777.3,
       "patches": []
     },
     {
@@ -715,10 +667,10 @@
       "cover_url": "null",
       "steam_app_id": "1677110",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [171, 172, 173],
-      "total_size_mb": null,
+      "total_size_mb": 4075.9,
       "patches": []
     },
     {
@@ -730,10 +682,10 @@
       "cover_url": "null",
       "steam_app_id": "648800",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [175, 176],
-      "total_size_mb": null,
+      "total_size_mb": 2391.2,
       "patches": []
     },
     {
@@ -745,10 +697,10 @@
       "cover_url": "null",
       "steam_app_id": "3071240",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [178, 179],
-      "total_size_mb": null,
+      "total_size_mb": 2747.9,
       "patches": []
     },
     {
@@ -760,10 +712,10 @@
       "cover_url": "null",
       "steam_app_id": "4715160",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [181],
-      "total_size_mb": null,
+      "total_size_mb": 1149.3,
       "patches": []
     },
     {
@@ -775,10 +727,10 @@
       "cover_url": "null",
       "steam_app_id": "5118500",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [183, 184],
-      "total_size_mb": null,
+      "total_size_mb": 3596.2,
       "patches": []
     },
     {
@@ -790,10 +742,10 @@
       "cover_url": "null",
       "steam_app_id": "3834090",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [186],
-      "total_size_mb": null,
+      "total_size_mb": 1026.3,
       "patches": []
     },
     {
@@ -805,10 +757,10 @@
       "cover_url": "null",
       "steam_app_id": "3844970",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [188, 189],
-      "total_size_mb": null,
+      "total_size_mb": 3163.8,
       "patches": []
     },
     {
@@ -820,10 +772,10 @@
       "cover_url": "null",
       "steam_app_id": "3241660",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [191],
-      "total_size_mb": null,
+      "total_size_mb": 894.4,
       "patches": []
     },
     {
@@ -835,10 +787,10 @@
       "cover_url": "null",
       "steam_app_id": "4656000",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [193],
-      "total_size_mb": null,
+      "total_size_mb": 320.1,
       "patches": []
     },
     {
@@ -850,10 +802,25 @@
       "cover_url": "null",
       "steam_app_id": "3400930",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_single",
       "archive_password": null,
       "message_ids": [195],
-      "total_size_mb": null,
+      "total_size_mb": 860.9,
+      "patches": []
+    },
+    {
+      "id": "How_to_Fish",
+      "title": "How to Fish",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Симулятор рыбалки с физикой для 1–4 игроков. Вы плывёте себе на лодке и тут внезапно врезаетесь в небольшой островок. Чтобы найти путь домой, придется научиться рыбачить.",
+      "cover_url": "null",
+      "steam_app_id": "4001890",
+      "exe_path": "null",
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [197],
+      "total_size_mb": 334.8,
       "patches": []
     },
     {
@@ -865,10 +832,55 @@
       "cover_url": "null",
       "steam_app_id": "251570",
       "exe_path": "null",
-      "archive_type": "unknown",
+      "archive_type": "rar_multipart",
       "archive_password": null,
       "message_ids": [199, 200, 201, 202, 203, 204, 205, 206, 207],
-      "total_size_mb": null,
+      "total_size_mb": 16325.0,
+      "patches": []
+    },
+    {
+      "id": "Palworld",
+      "title": "Palworld",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Собирайте удивительных существ — Палов — на просторах огромного мира, отправляйте их сражаться и трудиться на фабриках, стройте с их помощью здания и выращивайте плантации в этом абсолютно новом симуляторе выживания в открытом мире, поддерживающем совместный режим.",
+      "cover_url": "null",
+      "steam_app_id": "1623730",
+      "exe_path": "null",
+      "archive_type": "rar_multipart",
+      "archive_password": null,
+      "message_ids": [209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224],
+      "total_size_mb": 29964.3,
+      "patches": []
+    },
+    {
+      "id": "Necesse",
+      "title": "Necesse",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Стройте, выполняйте задания и покоряйте бескрайний процедурно генерируемый мир в одиночку или с друзьями. Развивайте поселение, исследуйте подземелья, сражайтесь с монстрами, добывайте руду, создавайте снаряжение, нанимайте мастеров – и это далеко не все!",
+      "cover_url": "null",
+      "steam_app_id": "1169040",
+      "exe_path": "null",
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [226],
+      "total_size_mb": 368.0,
+      "patches": []
+    },
+    {
+      "id": "Tinkerlands",
+      "title": "Tinkerlands",
+      "version": "1.0.0",
+      "base_version": "1.0.0",
+      "description": "Исследуйте, крафтите и сражайтесь на неизведанных островах в одиночку или в кооперативе до 4 игроков! Tinkerlands — это захватывающее приключение, где вы будете строить поселение, мастерить полезные инструменты для выживания и даже использовать магию!",
+      "cover_url": "null",
+      "steam_app_id": "2617700",
+      "exe_path": "null",
+      "archive_type": "rar_single",
+      "archive_password": null,
+      "message_ids": [228],
+      "total_size_mb": 158.1,
       "patches": []
     }
   ]
