@@ -609,7 +609,16 @@
         140
       ],
       "total_size_mb": 3076,
-      "patches": []
+      "patches": [
+        {
+  "from_version": "1.0.0",
+  "to_version": "1.0.1",
+  "archive_type": "rar_single",
+  "message_ids": [230],
+  "delete_files": ["Risk of Rain 2/steam_api64.dll"],
+  "archive_password": null
+        }
+      ]
     },
     {
       "id": "Hubble_Bubble",
