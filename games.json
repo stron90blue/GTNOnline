@@ -596,7 +596,7 @@
     {
       "id": "Risk_of_Rain_2",
       "title": "Risk of Rain 2",
-      "version": "1.0.2",
+      "version": "1.0.1",
       "base_version": "1.0.0",
       "description": "Выберитесь с хаотичной неизвестной планеты, отбиваясь от полчищ безумных монстров в одиночку или с друзьями. Неожиданно комбинируйте найденные предметы и становитесь разрушительной силой.",
       "cover_url": null,
@@ -611,8 +611,8 @@
       "total_size_mb": 3076,
       "patches": [
         {
-  "from_version": "1.0.1",
-  "to_version": "1.0.2",
+  "from_version": "1.0.0",
+  "to_version": "1.0.1",
   "archive_type": "rar_single",
   "message_ids": [231],
   "delete_files": [],
